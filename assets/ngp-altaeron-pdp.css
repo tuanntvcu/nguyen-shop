@@ -984,7 +984,9 @@ bundle-deals-widget input[type="radio"]{
 }
 
 @media (max-width:749px){
-  body:has(.ngp-altaeron-pdp--reels-v3 .ngp-apdp-sticky:not([hidden])) .Avada-Faqs_Button.bottom{bottom:100px!important}
+  body:has(:is(.ngp-altaeron-pdp--reels-v3,.ngp-altaeron-pdp--dialfit) .ngp-apdp-sticky:not([hidden])) .Avada-Faqs_Button.bottom{
+    bottom:calc(100px + env(safe-area-inset-bottom, 0px))!important;
+  }
 }
 :is(.ngp-apdp-button,.ngp-altaeron-relief-closing__cta).loading{color:transparent;position:relative}
 :is(.ngp-apdp-button,.ngp-altaeron-relief-closing__cta).loading>*:not(.loading__spinner){opacity:0}
