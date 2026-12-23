@@ -554,11 +554,25 @@
     }
   },
   "storefront": {
+    "announcement": {
+      "early_black_friday_sale": "🔥 VROEGE EINDEJAARSUITVERKOOP — TOT 50% KORTING"
+    },
     "cart_drawer": {
       "welcome_discount_applied": "WELCOME-korting succesvol toegepast!"
     }
   },
+  "altaeron_pdp_reels_v2": {
+    "promotion": {
+      "eyebrow": "Eindejaarsuitverkoop",
+      "cta": "Pak mijn eindejaarsaanbieding",
+      "announcement_desktop": "🔥 Eindejaarsuitverkoop — 15% extra korting",
+      "announcement_mobile": "Eindejaarsuitverkoop — 15% extra korting"
+    }
+  },
   "altaeron_pdp_reels_v3": {
+    "hero": {
+      "black_friday_sale": "EINDEJAARSUITVERKOOP"
+    },
     "delivery_options": {
       "title": "Bezorgopties",
       "ship_title": "Wereldwijde verzending",

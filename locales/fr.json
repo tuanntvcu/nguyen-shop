@@ -569,7 +569,7 @@
       "free_shipping_worldwide": "LIVRAISON GRATUITE DANS LE MONDE ENTIER",
       "free_shipping_threshold": "LIVRAISON GRATUITE DÈS 39 $ D’ACHAT",
       "free_shipping": "LIVRAISON GRATUITE",
-      "early_black_friday_sale": "🔥 PROMO BLACK FRIDAY EN AVANCE — JUSQU’À 50 % DE RÉDUCTION"
+      "early_black_friday_sale": "🔥 PROMOTIONS DE FIN D’ANNÉE EN AVANT-PREMIÈRE — JUSQU’À 50 % DE RÉDUCTION"
     },
     "cart_drawer": {
       "intro": "Vous êtes sur le point de retrouver plus de confort dans vos mouvements.",
@@ -1327,7 +1327,7 @@
   },
   "altaeron_pdp_reels_v2": {
     "promotion": {
-      "eyebrow": "Promotion Black Friday",
+      "eyebrow": "Promotions de fin d’année",
       "title": "Plus de soulagement. Payez moins.",
       "offer": "15 % de réduction supplémentaire",
       "automatically_applied": "",
@@ -1338,9 +1338,9 @@
       "hours": "Heures",
       "minutes": "Minutes",
       "seconds": "Secondes",
-      "cta": "Profiter de l’offre Black Friday",
-      "announcement_desktop": "🔥 Promotion Black Friday — 15 % de réduction supplémentaire",
-      "announcement_mobile": "Promotion Black Friday — 15 % de réduction supplémentaire"
+      "cta": "Profiter de l’offre de fin d’année",
+      "announcement_desktop": "🔥 Promotions de fin d’année — 15 % de réduction supplémentaire",
+      "announcement_mobile": "Promotions de fin d’année — 15 % de réduction supplémentaire"
     },
     "common": {
       "save": "Économisez",
@@ -1529,6 +1529,7 @@
       "pickup_address": "550 N Detroit St, Warsaw, IN 46582, ?tats-Unis"
     },
     "hero": {
+      "black_friday_sale": "PROMOTIONS DE FIN D’ANNÉE",
       "product_name": "Altaeron™ Correcteur Réglable pour Hallux Valgus",
       "headline": "Redressez votre gros orteil. Réduisez la bosse de l’hallux valgus.",
       "headline_html": "<strong>Redressez</strong> votre <strong>gros orteil</strong>. <strong>Réduisez</strong> la <strong>bosse de l’hallux valgus</strong>.",

@@ -560,7 +560,7 @@
       "free_shipping_worldwide": "MIỄN PHÍ VẬN CHUYỂN TOÀN CẦU",
       "free_shipping_threshold": "MIỄN PHÍ VẬN CHUYỂN CHO ĐƠN TỪ $39",
       "free_shipping": "MIỄN PHÍ VẬN CHUYỂN",
-      "early_black_friday_sale": "🔥 ƯU ĐÃI BLACK FRIDAY SỚM — GIẢM ĐẾN 50%"
+      "early_black_friday_sale": "🔥 ƯU ĐÃI CUỐI NĂM MỞ SỚM — GIẢM ĐẾN 50%"
     },
     "cart_drawer": {
       "welcome_discount_applied": "Đã áp dụng thành công ưu đãi WELCOME!"
@@ -599,7 +599,18 @@
     "result_2_html": "<p>người dùng cho biết cơn đau hết sau 14 ngày sử dụng đều đặn (30 phút/ngày)</p>",
     "result_3_html": "<p>người dùng nhận thấy vị trí ngón chân cải thiện rõ sau 30 ngày sử dụng đều đặn (30 phút/ngày)</p>"
   },
+  "altaeron_pdp_reels_v2": {
+    "promotion": {
+      "eyebrow": "Ưu đãi cuối năm",
+      "cta": "Nhận ưu đãi cuối năm",
+      "announcement_desktop": "🔥 Ưu đãi cuối năm — Giảm thêm 15%",
+      "announcement_mobile": "Ưu đãi cuối năm — Giảm thêm 15%"
+    }
+  },
   "altaeron_pdp_reels_v3": {
+    "hero": {
+      "black_friday_sale": "ƯU ĐÃI CUỐI NĂM"
+    },
     "delivery_options": {
       "title": "T?y ch?n giao h?ng",
       "ship_title": "Giao h?ng to?n c?u",

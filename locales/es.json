@@ -569,7 +569,7 @@
       "free_shipping_worldwide": "ENVÍO GRATUITO A TODO EL MUNDO",
       "free_shipping_threshold": "ENVÍO GRATUITO EN PEDIDOS DE $39 O MÁS",
       "free_shipping": "ENVÍO GRATIS",
-      "early_black_friday_sale": "🔥 OFERTAS ANTICIPADAS DE BLACK FRIDAY — HASTA UN 50 % DE DESCUENTO"
+      "early_black_friday_sale": "🔥 OFERTAS ANTICIPADAS DE FIN DE AÑO — HASTA UN 50 % DE DESCUENTO"
     },
     "cart_drawer": {
       "intro": "Estás un paso más cerca de moverte con mayor comodidad.",
@@ -1327,7 +1327,7 @@
   },
   "altaeron_pdp_reels_v2": {
     "promotion": {
-      "eyebrow": "Ofertas de Black Friday",
+      "eyebrow": "Ofertas de fin de año",
       "title": "Más alivio. Paga menos.",
       "offer": "15 % de descuento adicional",
       "automatically_applied": "",
@@ -1338,9 +1338,9 @@
       "hours": "Horas",
       "minutes": "Minutos",
       "seconds": "Segundos",
-      "cta": "Conseguir mi oferta de Black Friday",
-      "announcement_desktop": "🔥 Ofertas de Black Friday — 15 % de descuento adicional",
-      "announcement_mobile": "Ofertas de Black Friday — 15 % de descuento adicional"
+      "cta": "Conseguir mi oferta de fin de año",
+      "announcement_desktop": "🔥 Ofertas de fin de año — 15 % de descuento adicional",
+      "announcement_mobile": "Ofertas de fin de año — 15 % de descuento adicional"
     },
     "common": {
       "save": "Ahorra",
@@ -1529,6 +1529,7 @@
       "pickup_address": "550 N Detroit St, Warsaw, IN 46582, EE. UU."
     },
     "hero": {
+      "black_friday_sale": "OFERTAS DE FIN DE AÑO",
       "product_name": "Altaeron™ Corrector Ajustable para Juanetes",
       "headline": "Endereza tu dedo gordo. Reduce la prominencia del juanete.",
       "headline_html": "<strong>Endereza</strong> tu <strong>dedo gordo</strong>. <strong>Reduce</strong> la <strong>prominencia del juanete</strong>.",

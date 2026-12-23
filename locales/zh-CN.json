@@ -560,7 +560,7 @@
       "free_shipping_worldwide": "全球免费配送",
       "free_shipping_threshold": "订单满39美元免运费",
       "free_shipping": "免费配送",
-      "early_black_friday_sale": "🔥 黑色星期五提前开售 — 最高五折"
+      "early_black_friday_sale": "🔥 年终特卖提前开启 — 最高立减50%"
     },
     "cart_drawer": {
       "welcome_discount_applied": "WELCOME 优惠已成功应用！"
@@ -587,7 +587,18 @@
     "result_2_html": "<p>的用户表示，坚持使用14天后（每天30分钟），疼痛消失</p>",
     "result_3_html": "<p>的用户表示，坚持使用30天后（每天30分钟），脚趾排列明显改善</p>"
   },
+  "altaeron_pdp_reels_v2": {
+    "promotion": {
+      "eyebrow": "年终特卖",
+      "cta": "领取年终优惠",
+      "announcement_desktop": "🔥 年终特卖 — 额外再减15%",
+      "announcement_mobile": "年终特卖 — 额外再减15%"
+    }
+  },
   "altaeron_pdp_reels_v3": {
+    "hero": {
+      "black_friday_sale": "年终特卖"
+    },
     "delivery_options": {
       "title": "????",
       "ship_title": "????",

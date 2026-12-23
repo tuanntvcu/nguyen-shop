@@ -569,7 +569,7 @@
       "free_shipping_worldwide": "FRETE GRÁTIS PARA TODO O MUNDO",
       "free_shipping_threshold": "FRETE GRÁTIS EM PEDIDOS DE US$ 39 OU MAIS",
       "free_shipping": "FRETE GRÁTIS",
-      "early_black_friday_sale": "🔥 OFERTAS ANTECIPADAS DE BLACK FRIDAY — ATÉ 50% DE DESCONTO"
+      "early_black_friday_sale": "🔥 OFERTAS ANTECIPADAS DE FIM DE ANO — ATÉ 50% DE DESCONTO"
     },
     "cart_drawer": {
       "intro": "Você está a um passo de se movimentar com mais conforto.",
@@ -765,7 +765,7 @@
   },
   "altaeron_pdp_reels_v2": {
     "promotion": {
-      "eyebrow": "Ofertas de Black Friday",
+      "eyebrow": "Ofertas de fim de ano",
       "title": "Mais alívio. Menos gasto.",
       "offer": "15% de desconto extra",
       "automatically_applied": "",
@@ -776,9 +776,9 @@
       "hours": "Horas",
       "minutes": "Minutos",
       "seconds": "Segundos",
-      "cta": "Quero minha oferta de Black Friday",
-      "announcement_desktop": "🔥 Ofertas de Black Friday — 15% de desconto extra",
-      "announcement_mobile": "Ofertas de Black Friday — 15% de desconto extra"
+      "cta": "Quero minha oferta de fim de ano",
+      "announcement_desktop": "🔥 Ofertas de fim de ano — 15% de desconto extra",
+      "announcement_mobile": "Ofertas de fim de ano — 15% de desconto extra"
     },
     "common": {
       "save": "Economize",
@@ -967,6 +967,7 @@
       "pickup_address": "550 N Detroit St, Warsaw, IN 46582, EUA"
     },
     "hero": {
+      "black_friday_sale": "OFERTAS DE FIM DE ANO",
       "product_name": "Altaeron™ Corretor Ajustável para Joanetes",
       "headline": "Endireite seu dedão. Reduza a saliência do joanete.",
       "headline_html": "<strong>Endireite</strong> seu <strong>dedão</strong>. <strong>Reduza</strong> a <strong>saliência do joanete</strong>.",

@@ -561,7 +561,7 @@
       "free_shipping_worldwide": "世界中送料無料",
       "free_shipping_threshold": "39ドル以上のご注文で送料無料",
       "free_shipping": "送料無料",
-      "early_black_friday_sale": "🔥 ブラックフライデー先行セール — 最大50%オフ"
+      "early_black_friday_sale": "🔥 年末先行セール — 最大50%オフ"
     },
     "cart_drawer": {
       "welcome_discount_applied": "WELCOME割引が正常に適用されました！"
@@ -984,7 +984,7 @@
   },
   "altaeron_pdp_reels_v2": {
     "promotion": {
-      "eyebrow": "ブラックフライデーセール",
+      "eyebrow": "年末セール",
       "title": "もっと快適に。もっとお得に。",
       "offer": "さらに15%オフ",
       "automatically_applied": "",
@@ -995,9 +995,9 @@
       "hours": "時間",
       "minutes": "分",
       "seconds": "秒",
-      "cta": "ブラックフライデーセールを利用する",
-      "announcement_desktop": "🔥 ブラックフライデーセール — さらに15%オフ",
-      "announcement_mobile": "ブラックフライデーセール — さらに15%オフ"
+      "cta": "年末セールを利用する",
+      "announcement_desktop": "🔥 年末セール — さらに15%オフ",
+      "announcement_mobile": "年末セール — さらに15%オフ"
     },
     "common": {
       "save": "割引",
@@ -1186,6 +1186,7 @@
       "pickup_address": "550 N Detroit St, Warsaw, IN 46582, USA"
     },
     "hero": {
+      "black_friday_sale": "年末セール",
       "product_name": "Altaeron™ 調節式外反母趾サポーター",
       "headline": "足の親指をまっすぐに。外反母趾の出っ張りを目立ちにくく。",
       "headline_html": "足の親指を<strong>まっすぐに</strong>。外反母趾の出っ張りを<strong>目立ちにくく</strong>。",

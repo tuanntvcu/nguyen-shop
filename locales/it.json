@@ -562,6 +562,9 @@
     }
   },
   "storefront": {
+    "announcement": {
+      "early_black_friday_sale": "🔥 SALDI DI FINE ANNO IN ANTICIPO — FINO AL 50% DI SCONTO"
+    },
     "cart_drawer": {
       "welcome_discount_applied": "Sconto WELCOME applicato con successo!"
     }
@@ -587,7 +590,18 @@
     "result_2_html": "<p>degli utenti ha eliminato il dolore dopo 14 giorni di uso costante (30 min al giorno)</p>",
     "result_3_html": "<p>degli utenti ha notato miglioramenti visibili dopo 30 giorni di uso costante (30 min al giorno)</p>"
   },
+  "altaeron_pdp_reels_v2": {
+    "promotion": {
+      "eyebrow": "Saldi di fine anno",
+      "cta": "Approfitta dell’offerta di fine anno",
+      "announcement_desktop": "🔥 Saldi di fine anno — 15% di sconto extra",
+      "announcement_mobile": "Saldi di fine anno — 15% di sconto extra"
+    }
+  },
   "altaeron_pdp_reels_v3": {
+    "hero": {
+      "black_friday_sale": "SALDI DI FINE ANNO"
+    },
     "delivery_options": {
       "title": "Opzioni di consegna",
       "ship_title": "Spedizione in tutto il mondo",

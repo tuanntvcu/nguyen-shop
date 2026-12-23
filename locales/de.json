@@ -561,7 +561,7 @@
       "free_shipping_worldwide": "KOSTENLOSER WELTWEITER VERSAND",
       "free_shipping_threshold": "KOSTENLOSER VERSAND AB 39 $",
       "free_shipping": "KOSTENLOSER VERSAND",
-      "early_black_friday_sale": "🔥 FRÜHE BLACK-FRIDAY-AKTION — BIS ZU 50 % RABATT"
+      "early_black_friday_sale": "🔥 JAHRESEND-SALE VORAB — BIS ZU 50 % RABATT"
     },
     "cart_drawer": {
       "intro": "Sie sind angenehmerer Bewegung einen Schritt näher.",
@@ -1319,7 +1319,7 @@
   },
   "altaeron_pdp_reels_v2": {
     "promotion": {
-      "eyebrow": "Black Friday Sale",
+      "eyebrow": "Jahresend-Sale",
       "title": "Mehr Entlastung. Weniger bezahlen.",
       "offer": "Zusätzlich 15 % Rabatt",
       "automatically_applied": "",
@@ -1330,9 +1330,9 @@
       "hours": "Stunden",
       "minutes": "Minuten",
       "seconds": "Sekunden",
-      "cta": "Black-Friday-Angebot sichern",
-      "announcement_desktop": "🔥 Black Friday Sale — Zusätzlich 15 % Rabatt",
-      "announcement_mobile": "Black Friday Sale — Zusätzlich 15 % Rabatt"
+      "cta": "Jahresend-Angebot sichern",
+      "announcement_desktop": "🔥 Jahresend-Sale — Zusätzlich 15 % Rabatt",
+      "announcement_mobile": "Jahresend-Sale — Zusätzlich 15 % Rabatt"
     },
     "common": {
       "save": "Sparen",
@@ -1521,6 +1521,7 @@
       "pickup_address": "550 N Detroit St, Warsaw, IN 46582, USA"
     },
     "hero": {
+      "black_friday_sale": "JAHRESEND-SALE",
       "product_name": "Altaeron™ Verstellbarer Ballenzehkorrektor",
       "headline": "Begradigen Sie Ihren großen Zeh. Verkleinern Sie den Ballenzeh optisch.",
       "headline_html": "<strong>Begradigen Sie</strong> Ihren <strong>großen Zeh</strong>. <strong>Verkleinern Sie</strong> den <strong>Ballenzeh optisch</strong>.",

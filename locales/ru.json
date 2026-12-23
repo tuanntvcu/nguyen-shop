@@ -570,11 +570,25 @@
     }
   },
   "storefront": {
+    "announcement": {
+      "early_black_friday_sale": "🔥 РАННЯЯ РАСПРОДАЖА В КОНЦЕ ГОДА — СКИДКИ ДО 50%"
+    },
     "cart_drawer": {
       "welcome_discount_applied": "Скидка WELCOME успешно применена!"
     }
   },
+  "altaeron_pdp_reels_v2": {
+    "promotion": {
+      "eyebrow": "Распродажа в конце года",
+      "cta": "Воспользоваться предложением конца года",
+      "announcement_desktop": "🔥 Распродажа в конце года — Дополнительная скидка 15%",
+      "announcement_mobile": "Распродажа в конце года — Дополнительная скидка 15%"
+    }
+  },
   "altaeron_pdp_reels_v3": {
+    "hero": {
+      "black_friday_sale": "РАСПРОДАЖА В КОНЦЕ ГОДА"
+    },
     "delivery_options": {
       "title": "???????? ????????",
       "ship_title": "???????? ?? ????? ????",

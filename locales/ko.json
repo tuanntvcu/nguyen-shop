@@ -554,6 +554,9 @@
     }
   },
   "storefront": {
+    "announcement": {
+      "early_black_friday_sale": "🔥 연말 사전 세일 — 최대 50% 할인"
+    },
     "cart_drawer": {
       "welcome_discount_applied": "WELCOME 할인이 성공적으로 적용되었습니다!"
     }
@@ -579,7 +582,18 @@
     "result_2_html": "<p>의 사용자가 14일간 꾸준히 사용한 후(하루 30분) 통증이 사라졌다고 답했습니다</p>",
     "result_3_html": "<p>의 사용자가 30일간 꾸준히 사용한 후(하루 30분) 눈에 띄는 개선을 확인했습니다</p>"
   },
+  "altaeron_pdp_reels_v2": {
+    "promotion": {
+      "eyebrow": "연말 세일",
+      "cta": "연말 할인 받기",
+      "announcement_desktop": "🔥 연말 세일 — 추가 15% 할인",
+      "announcement_mobile": "연말 세일 — 추가 15% 할인"
+    }
+  },
   "altaeron_pdp_reels_v3": {
+    "hero": {
+      "black_friday_sale": "연말 세일"
+    },
     "delivery_options": {
       "title": "?? ??",
       "ship_title": "? ?? ??",

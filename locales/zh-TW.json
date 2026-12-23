@@ -578,7 +578,7 @@
       "free_shipping_worldwide": "全球免費送貨",
       "free_shipping_threshold": "訂單滿 39 美元免運費",
       "free_shipping": "免運費",
-      "early_black_friday_sale": "🔥 黑色星期五提前開跑 — 最高 5 折優惠"
+      "early_black_friday_sale": "🔥 年終特賣提前開跑 — 最高省 50%"
     },
     "home": {
       "review_placeholder": "新增後，客戶評論內容將顯示在此。",
@@ -1341,7 +1341,7 @@
   },
   "altaeron_pdp_reels_v2": {
     "promotion": {
-      "eyebrow": "黑色星期五特賣",
+      "eyebrow": "年終特賣",
       "title": "獲得更多救濟。少付錢。",
       "offer": "額外 15% 折扣",
       "automatically_applied": "",
@@ -1352,9 +1352,9 @@
       "hours": "時間",
       "minutes": "分分鐘",
       "seconds": "秒數",
-      "cta": "獲得黑色星期五優惠",
-      "announcement_desktop": "🔥 黑色星期五特賣 — 額外 15% 折扣",
-      "announcement_mobile": "黑色星期五特賣 — 額外 15% 折扣"
+      "cta": "領取年終優惠",
+      "announcement_desktop": "🔥 年終特賣 — 再享 15% 折扣",
+      "announcement_mobile": "年終特賣 — 再享 15% 折扣"
     },
     "common": {
       "save": "儲存",
@@ -1543,6 +1543,7 @@
       "pickup_address": "550 N Detroit St, Warsaw, IN 46582, USA"
     },
     "hero": {
+      "black_friday_sale": "年終特賣",
       "product_name": "Altaeron™ 可調式拇囊炎矯正器",
       "headline": "伸直你的大腳趾。減少拇囊炎腫塊。",
       "headline_html": "<strong>拉直</strong>您的<strong>大腳趾</strong>。<strong>減少</strong> <strong>拇囊炎腫塊</strong>。",
